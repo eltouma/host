@@ -87,25 +87,6 @@ nav {
   text-align: left;
 }
 
-.link-to-book {
-  text-decoration: none;
-  background: #a5b68d;
-  color: white;
-  padding: 0.8rem 1.6rem;
-  border-radius: 40px;
-  font-size: 1rem;
-  letter-spacing: 1px;
-  transition: background 0.3s ease;
-  text-transform: uppercase;
-}
-
-.link-to-book:hover,
-.link-to-book a:hover {
-  background: #8ba574;
-  text-decoration: none;
-  color: white;
-}
-
 .about-section {
   padding: 4rem 10%;
   background: #ffffff;
@@ -244,5 +225,55 @@ nav {
   .contact-adress {
     margin: 0 auto;
   }
+}
+
+.card-product-wrapper {
+  margin-top: 2rem;      
+  margin-left: -30px;
+  max-width: 720px;
+  font-size: 1.3rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.card-product {
+  overflow: hidden;
+  height: 140px;
+  width: 100%;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+
+.card-product:hover {
+  transform: translateY(-2px);
+}
+
+.card-product img {
+  height: 100%;
+  width: 140px;
+  object-fit: cover;
+}
+
+.card-product .card-product-infos {
+  padding: 20px;
+}
+
+.card-product h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+.card-product p {
+  font-size: 16px;
+  line-height: 1.4;
+  color: #555;
+  margin-bottom: 0;
+  margin-top: 8px;
 }
 
